@@ -216,7 +216,7 @@ The new coordinate-only wrappers do not vendor pretrained weights in this reposi
 - `csp*`: pass a local CSP `.pth.tar` checkpoint with `checkpoint=...` if the Dropbox auto-download is not available or if you want a specific CSP variant/checkpoint
 - `gtloc`: always requires a local GT-Loc checkpoint via `checkpoint=...`
 - `torchspatial_*`: no checkpoint is required
-- `terranova` / `terranova_spatial`: weights are downloaded automatically from `crp94/terranova` through the `terranova` package (`pip install git+https://github.com/crp94/terranova-model`, included in `.[models]`). Point at a local snapshot with `repo=/path/to/snapshot`, or pin `revision=...`, `cache=...`, `space=...`, `batch_size=...`
+- `terranova` / `terranova_spatial`: weights are downloaded automatically from `crp94/terranova` through the `terranova` package (`pip install terranova`, included in `.[models]` and `.[all]`). Point at a local snapshot with `repo=/path/to/snapshot`, or pin `revision=...`, `cache=...`, `space=...`, `batch_size=...`
 
 Use `--encoder_root` for these paths. It accepts either `encoder=/plain/path` or a semicolon-separated spec such as `encoder=repo=/path/to/repo;checkpoint=/path/to/model.pt`.
 
