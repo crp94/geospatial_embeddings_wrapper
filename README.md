@@ -83,7 +83,7 @@ The point-query CLI uses the same layouts in both `.pt` and `.npz` outputs.
 
 ### Prerequisites
 
-- Python 3.10+
+- Python 3.12+
 - `pip`
 - optional CUDA GPU for faster `geoclip` / `satclip`
 

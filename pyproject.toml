@@ -7,7 +7,7 @@ name = "geospatial-embeddings-wrapper"
 version = "0.1.0"
 description = "Unified coordinate-based interfaces for geospatial embedding models and raster products."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = { file = "LICENSE" }
 authors = [{ name = "Carlos" }]
 dependencies = [
