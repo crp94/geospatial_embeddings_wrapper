@@ -4,7 +4,7 @@ TerraNova (Rodriguez-Pardo & Tavoni, 2026, arXiv:2607.29527) encodes location,
 country, time and task with dedicated encoders and fuses them into a shared
 spatiotemporal state.  The frozen backbone is published on the Hugging Face
 Hub as ``crp94/terranova`` and loaded through the ``terranova`` Python package
-(``pip install git+https://github.com/crp94/terranova-model``).
+(``pip install terranova``).
 
 This repository's public contract is ``(latitude, longitude)`` input; TerraNova
 natively expects ``[lon, lat]``, so the adapter flips the columns.  Two
@@ -36,8 +36,7 @@ TERRANOVA_CITATION = (
 )
 TERRANOVA_INSTALL_HINT = (
     "The 'terranova' package is required for the TerraNova encoders. Install it with "
-    "`pip install git+https://github.com/crp94/terranova-model` (or `pip install "
-    "\".[models]\"` from this repository)."
+    "`pip install terranova` (or `pip install \".[models]\"` from this repository)."
 )
 
 

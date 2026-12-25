@@ -169,7 +169,7 @@ class TerraNovaMissingPackageTests(unittest.TestCase):
         with mock.patch.dict(sys.modules, {"terranova": None}):
             with self.assertRaises(ImportError) as ctx:
                 get_encoder_class("terranova")(device="cpu")
-        self.assertIn("terranova-model", str(ctx.exception))
+        self.assertIn("pip install terranova", str(ctx.exception))
 
 
 if __name__ == "__main__":
